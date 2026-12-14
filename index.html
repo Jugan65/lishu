@@ -82,7 +82,7 @@
       <div class="stat reveal"><b><span data-count="6.92" data-dec="2">0</span> GiB</b><span data-zh="56.8B MoE 压至单卡 12 GB 零卸载" data-en="56.8B MoE fits a single 12 GB GPU, zero offload">56.8B MoE 压至单卡 12 GB 零卸载</span></div>
       <div class="stat blue reveal"><b>1M+ <small style="font-size:.55em">TOKENS</small></b><span data-zh="WarpInf-F2 硬件自适应无限上下文 · 100% 召回" data-en="WarpInf-F2 hardware-adaptive infinite context · 100% recall">WarpInf-F2 硬件自适应无限上下文 · 100% 召回</span></div>
       <div class="stat amber reveal"><b><span data-count="92.89" data-dec="2">0</span>%</b><span data-zh="WarpVec 2.0 零码本加密检索 NN5@10 · 零训练" data-en="WarpVec 2.0 zero-LUT encrypted retrieval NN5@10 · zero training">WarpVec 2.0 零码本加密检索 NN5@10 · 零训练</span></div>
-      <div class="stat violet reveal"><b><span data-count="12" data-dec="0">0</span>+</b><span data-zh="旗舰模型 HuggingFace &amp; 魔搭同步发布" data-en="Flagships released on HuggingFace &amp; ModelScope">旗舰模型 HuggingFace &amp; 魔搭同步发布</span></div>
+      <div class="stat violet reveal"><b><span data-count="20" data-dec="0">0</span>+</b><span data-zh="旗舰模型 HuggingFace &amp; 魔搭同步发布" data-en="Flagships released on HuggingFace &amp; ModelScope">旗舰模型 HuggingFace &amp; 魔搭同步发布</span></div>
     </div>
   </div>
 </section>
@@ -220,6 +220,26 @@
       </div>
 
       <div class="model-row" data-cat="llm">
+        <div class="m-name"><b>Qwen4-35B-A3B-WarpBit-T1.5</b><span>56.8B MoE · 12 GB Sweet Spot + MTP Speculative</span></div>
+        <div class="m-tier"><span class="tier">1024S · 1.5-Bit MoE</span></div>
+        <div class="m-metric">8.84 GiB GPU · 60.27 tok/s Lossless MTP · 9.90 WT2 PPL</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/Qwen4-35B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">HF ↗</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/Qwen4-35B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 ↗" data-en="MS ↗">魔搭 ↗</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="llm">
+        <div class="m-name"><b>Gemma-4-31B-it-WarpBit-v6</b><span>31B Dense 60L Flagship · Zero-Offload 12 GB</span></div>
+        <div class="m-tier"><span class="tier">256S Dual-Pipe</span></div>
+        <div class="m-metric">9.63 GiB GPU · 18.15 tok/s · 100% ARC-E · 96% GSM8K</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/Gemma-4-31B-it-WarpBit-v6" target="_blank" rel="noopener noreferrer">HF ↗</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/Gemma-4-31B-it-WarpBit-v6" target="_blank" rel="noopener noreferrer" data-zh="魔搭 ↗" data-en="MS ↗">魔搭 ↗</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="llm">
         <div class="m-name"><b>Qwen4-35B-A3B-WarpBit-1Bit</b><span>56.8B MoE + WarpInf-F2 Infinite Context</span></div>
         <div class="m-tier"><span class="tier">1024S · 1-Bit MoE</span></div>
         <div class="m-metric">6.92 GiB GPU · 15.82 WT2 PPL · 920K GPU KV Co-Resident</div>
@@ -304,6 +324,42 @@
           <a class="dl" href="https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
           <a class="dl ms" href="https://modelscope.cn/models/jugan96/LTX-2-19B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 T2.5" data-en="MS T2.5">魔搭 T2.5</a>
           <a class="dl ms" href="https://modelscope.cn/models/jugan96/LTX-2-19B-WarpBit-H4" target="_blank" rel="noopener noreferrer" data-zh="魔搭 H4" data-en="MS H4">魔搭 H4</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="image">
+        <div class="m-name"><b>MiniMax-H3-Image-WarpBit (H4 / T2.5)</b><span>33.1B Flagship 6-Step PDD Image DiT</span></div>
+        <div class="m-tier"><span class="tier amber">Image DiT · 2 Tiers</span></div>
+        <div class="m-metric">9.45 GiB T2.5 (12 GB Fit!) · 13.25 s/pass · 6.53× Shrink</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+          <a class="dl" href="https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/MiniMax-H3-Image-WarpBit-T2.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 T2.5" data-en="MS T2.5">魔搭 T2.5</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/MiniMax-H3-Image-WarpBit-H4" target="_blank" rel="noopener noreferrer" data-zh="魔搭 H4" data-en="MS H4">魔搭 H4</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="video">
+        <div class="m-name"><b>Wan2.2-I2V-A14B-WarpBit (H4 / T2.5)</b><span>Dual-14B MoE Image-to-Video DiT</span></div>
+        <div class="m-tier"><span class="tier blue">I2V DiT · 2 Tiers</span></div>
+        <div class="m-metric">4.56 GiB/exp · 8.11 GiB Peak · 25.67 s/pass Full-Turbo</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/Wan2.2-I2V-A14B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+          <a class="dl" href="https://huggingface.co/Jugan1996/Wan2.2-I2V-A14B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/Wan2.2-I2V-A14B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 T2.5" data-en="MS T2.5">魔搭 T2.5</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/Wan2.2-I2V-A14B-WarpBit-H4" target="_blank" rel="noopener noreferrer" data-zh="魔搭 H4" data-en="MS H4">魔搭 H4</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="video">
+        <div class="m-name"><b>LTX-2.5-22B-WarpBit (H4 / T2.5)</b><span>22B Joint Audio+Video DiT (8 GB Ready)</span></div>
+        <div class="m-tier"><span class="tier blue">A+V DiT · 2 Tiers</span></div>
+        <div class="m-metric">6.48 GiB Res · 7.16 GiB Peak · 4.32 s/pass (5.53× Shrink)</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+          <a class="dl" href="https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/LTX-2.5-22B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 T2.5" data-en="MS T2.5">魔搭 T2.5</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/LTX-2.5-22B-WarpBit-H4" target="_blank" rel="noopener noreferrer" data-zh="魔搭 H4" data-en="MS H4">魔搭 H4</a>
         </div>
       </div>
 
