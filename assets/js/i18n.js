@@ -29,7 +29,7 @@
         document.querySelectorAll('[data-zh][data-en]').forEach(function (el) {
             var val = el.getAttribute(lang === 'en' ? 'data-en' : 'data-zh');
             if (val === null) return;
-            if (val.indexOf('<br>') !== -1 || val.indexOf('<strong>') !== -1 || val.indexOf('<a ') !== -1) {
+            if (val.indexOf('<') !== -1) {
                 el.innerHTML = val;
             } else {
                 el.textContent = val;
