@@ -17,7 +17,7 @@ Official GitHub Pages portal for **Lishu Technologies** (`https://github.lishudi
 
 ## Contact
 
-- Commercial & General: `contact@lishudijun.com`
+- Commercial & General: `founder@lishudijun.com`
 - Security Disclosure: `security@lishudijun.com`
 
 ## Public / Private Boundary
