@@ -1,41 +1,25 @@
-# Lishu Open Technology
+# Lishu Technologies Portal
 
-公开技术、工程文档与开发者生态。
+Official GitHub Pages portal for **Lishu Technologies** (`https://github.lishudijun.com`).
 
-## Website
+## Flagship Repositories
 
-GitHub Pages:
+- **[WarpBit](https://github.com/Lishu-Technologies/WarpBit)** — Sub-bit LLM / MoE / DiT inference engine (`H4`, `256S Dual-Pipeline`, `1024S`) + **`WarpInf-F2`** 1M–10M+ infinite context.
+- **[WarpVec](https://github.com/Lishu-Technologies/WarpVec)** — `v2.0.0` zero-LUT hardware-native encrypted GPU vector search engine.
+- **[Lishu-FlapSim](https://github.com/Lishu-Technologies/Lishu-FlapSim)** — `v2.0` 2D causal FSI & Curle aeroacoustics ornithopter simulator.
+- **[Lishu-OpenSeedAudio](https://github.com/Lishu-Technologies/Lishu-OpenSeedAudio)** — Cinema video audio, 3s voice cloning & ComfyUI 6-Node Pro Pack.
+- **[Lishu-ProtoVoice](https://github.com/Lishu-Technologies/Lishu-ProtoVoice)** — Real-time `<25 ms` CPU physical articulatory vocal tract synthesizer (MIT).
 
-https://github.lishudijun.com
+## Model Hubs
 
-## Public Areas
-
-- Source Code
-- Documentation
-- GitHub Discussions
-- Architecture Registry
-- Experiments
+- **HuggingFace**: https://huggingface.co/Jugan1996
+- **ModelScope**: https://modelscope.cn/profile/jugan96
 
 ## Contact
 
-General:
-
-contact@lishudijun.com
-
-Security:
-
-security@lishudijun.com
+- Commercial & General: `contact@lishudijun.com`
+- Security Disclosure: `security@lishudijun.com`
 
 ## Public / Private Boundary
 
-公开仓库只放计划长期公开的工程内容。
-
-不要提交：
-
-- 私有高级算法
-- 内部专业术语映射
-- Secret
-- Token
-- API Key
-- 商业核心代码
-- 客户数据
+Only public open-core engineering interfaces, verified benchmarks, and portal assets belong in this repository. Never commit private quantization pipelines, internal secrets, tokens, API keys, or customer data.

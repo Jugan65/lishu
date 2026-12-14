@@ -1,427 +1,191 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
->
-
-<meta
-    name="description"
-    content="Lishu Open Technology 开发者文档"
->
-
-<title>Documentation · Lishu Open Technology</title>
-
-<link
-    rel="stylesheet"
-    href="../assets/css/main.css"
->
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lishu Technologies 开发者工程文档 — WarpBit, WarpVec, FlapSim 快速上手与开放边界说明">
+<title>Documentation · Lishu Technologies</title>
+<link rel="stylesheet" href="../assets/css/main.css">
 <style>
-
 .docs-layout {
-    padding:
-        90px 6vw 120px;
-
-    display:
-        grid;
-
-    grid-template-columns:
-        230px minmax(0, 820px);
-
-    gap:
-        70px;
+    padding: 78px 6vw 110px;
+    display: grid;
+    grid-template-columns: 230px minmax(0, 860px);
+    gap: 64px;
 }
-
 .docs-sidebar {
-    position:
-        sticky;
-
-    top:
-        110px;
-
-    align-self:
-        start;
-
-    display:
-        flex;
-
-    flex-direction:
-        column;
-
-    gap:
-        13px;
-
-    font-size:
-        14px;
+    position: sticky;
+    top: 102px;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
 }
-
 .docs-sidebar strong {
-    margin-bottom:
-        10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
 }
-
 .docs-sidebar a {
-    color:
-        #666;
+    color: var(--ink-muted);
 }
-
+.docs-sidebar a:hover {
+    color: var(--ink);
+}
 .docs-content h1 {
-    margin:
-        0 0 24px;
-
-    font-size:
-        clamp(48px, 7vw, 86px);
-
-    line-height:
-        1;
-
-    letter-spacing:
-        -0.05em;
+    margin: 0 0 22px;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.04;
+    letter-spacing: -0.045em;
 }
-
 .docs-content h2 {
-    margin:
-        70px 0 18px;
-
-    font-size:
-        32px;
+    margin: 58px 0 16px;
+    font-size: 28px;
+    letter-spacing: -0.03em;
 }
-
 .docs-content p,
 .docs-content li {
-    color:
-        #555;
-
-    font-size:
-        16px;
+    color: var(--ink-muted);
+    font-size: 15.5px;
 }
-
 .docs-content pre {
-    margin:
-        24px 0;
-
-    padding:
-        24px;
-
-    overflow:
-        auto;
-
-    background:
-        #111;
-
-    color:
-        #f4f2ec;
-
-    font-size:
-        13px;
-
-    line-height:
-        1.7;
+    margin: 20px 0;
+    padding: 22px 24px;
+    overflow: auto;
+    background: var(--bg-dark);
+    color: #f4f2ec;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.7;
 }
-
 .docs-note {
-    margin:
-        28px 0;
-
-    padding:
-        22px;
-
-    border-left:
-        3px solid #111;
-
-    background:
-        rgba(255,255,255,0.45);
+    margin: 24px 0;
+    padding: 20px 22px;
+    border-left: 3px solid var(--ink);
+    background: var(--bg-elevated);
 }
-
-@media (max-width: 800px) {
-
+@media (max-width: 820px) {
     .docs-layout {
-        grid-template-columns:
-            1fr;
+        grid-template-columns: 1fr;
+        gap: 36px;
     }
-
     .docs-sidebar {
-        position:
-            static;
-
-        padding-bottom:
-            25px;
-
-        border-bottom:
-            1px solid #d3d0c7;
+        position: static;
+        padding-bottom: 22px;
+        border-bottom: 1px solid var(--line);
     }
-
 }
-
 </style>
-
 </head>
-
-
 <body>
 
-
 <header class="site-header">
-
-<a
-    class="logo"
-    href="../"
->
-LISHU
-</a>
-
-<nav class="nav">
-
-<a href="../">
-首页
-</a>
-
-<a href="../docs/">
-文档
-</a>
-
-<a href="../ecosystem/">
-生态
-</a>
-
-<a href="../registry/">
-架构库
-</a>
-
-<a
-    href="https://github.com/Jugan65/lishu"
-    target="_blank"
-    rel="noopener noreferrer"
->
-GitHub
-</a>
-
-</nav>
-
+    <div class="brand-wrap">
+        <a class="logo" href="../">
+            <span class="logo-mark" aria-hidden="true"></span>
+            LISHU
+        </a>
+        <span class="brand-tag">github.lishudijun.com</span>
+    </div>
+    <nav class="nav">
+        <a href="../">首页</a>
+        <a href="../#projects">核心产品</a>
+        <a href="../#models">模型仓库</a>
+        <a href="./" class="active">文档</a>
+        <a href="../ecosystem/">生态</a>
+        <a href="../registry/">架构库</a>
+        <a href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
 </header>
 
-
 <main class="docs-layout">
+    <aside class="docs-sidebar">
+        <strong>Documentation</strong>
+        <a href="#overview">概览与仓库目录</a>
+        <a href="#warpbit">WarpBit 快速开始</a>
+        <a href="#warpvec">WarpVec 2.0 快速开始</a>
+        <a href="#principles">公开与商业工程边界</a>
+        <a href="#community">参与生态</a>
+        <a href="#security">安全漏洞反馈</a>
+    </aside>
 
+    <article class="docs-content">
+        <p class="hero-label">DEVELOPER DOCUMENTATION</p>
+        <h1>工程文档</h1>
+        <p class="hero-description">
+            这里汇总 Lishu Technologies 各旗舰开源仓库的快速启动命令、环境要求与开放边界说明。每个项目的详细 API、CUDA 算子编译步骤及完整实测报告，请以对应 GitHub 仓库的 README 为准。
+        </p>
 
-<aside class="docs-sidebar">
+        <h2 id="overview">概览与官方仓库</h2>
+        <ul>
+            <li><strong>WarpBit v0.6</strong>（LLM / MoE / DiT 极速低比特推理 + WarpInf-F2 无限上下文）：<a href="https://github.com/Lishu-Technologies/WarpBit" target="_blank" rel="noopener noreferrer">github.com/Lishu-Technologies/WarpBit</a></li>
+            <li><strong>WarpVec v2.0</strong>（0-LUT 硬件原生加密向量检索引擎）：<a href="https://github.com/Lishu-Technologies/WarpVec" target="_blank" rel="noopener noreferrer">github.com/Lishu-Technologies/WarpVec</a></li>
+            <li><strong>Lishu-FlapSim v2.0</strong>（扑翼机 2D 因果流固耦合与气动声学仿真）：<a href="https://github.com/Lishu-Technologies/Lishu-FlapSim" target="_blank" rel="noopener noreferrer">github.com/Lishu-Technologies/Lishu-FlapSim</a></li>
+            <li><strong>Lishu-OpenSeedAudio</strong>（影视音效、3 秒声音克隆与 ComfyUI 6 节点包）：<a href="https://github.com/Lishu-Technologies/Lishu-OpenSeedAudio" target="_blank" rel="noopener noreferrer">github.com/Lishu-Technologies/Lishu-OpenSeedAudio</a></li>
+            <li><strong>Lishu-ProtoVoice</strong>（CPU &lt;25ms 实时物理声道合成，MIT）：<a href="https://github.com/Lishu-Technologies/Lishu-ProtoVoice" target="_blank" rel="noopener noreferrer">github.com/Lishu-Technologies/Lishu-ProtoVoice</a></li>
+        </ul>
 
-<strong>
-Documentation
-</strong>
+        <div class="docs-note">
+            <strong>模型权重下载双通道</strong>
+            <p style="margin:8px 0 0;">
+                海外用户推荐使用 <a href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">HuggingFace (Jugan1996)</a>；中国大陆高速下载推荐使用 <a href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">ModelScope 魔搭 (jugan96)</a>。
+            </p>
+        </div>
 
-<a href="#overview">
-概览
-</a>
+        <h2 id="warpbit">WarpBit v0.6 快速开始</h2>
+        <pre><code>git clone https://github.com/Lishu-Technologies/WarpBit.git
+cd WarpBit
 
-<a href="#start">
-快速开始
-</a>
+# 编译全部 6 个原生 CUDA 极速算子（含 256S 双流水与 WarpInf-F2 无限上下文）
+bash csrc/build.sh
 
-<a href="#structure">
-项目结构
-</a>
+# 运行 WarpInf-F2 1M 无限上下文硬件自检
+python3 tests/verify_warpinf_f2_infinite.py</code></pre>
 
-<a href="#principles">
-公开工程原则
-</a>
+        <h2 id="warpvec">WarpVec v2.0 快速开始</h2>
+        <pre><code>git clone https://github.com/Lishu-Technologies/WarpVec.git
+cd WarpVec
 
-<a href="#community">
-参与生态
-</a>
+# 编译 0-LUT F2-Chirp 位平面 popc CUDA 算子
+bash csrc/build.sh
 
-<a href="#security">
-安全问题
-</a>
+# 单卡 100 万向量检索基准测试 &amp; 密态 RAG 防泄露验证
+python3 examples/bench_1m_rtx3060.py
+python3 examples/encrypted_rag_demo.py</code></pre>
 
-</aside>
+        <h2 id="principles">公开与商业工程边界</h2>
+        <ul>
+            <li>公开仓库（AGPL-3.0 / MIT）包含完整的推理算子、可复现基准与公开模型接口。</li>
+            <li>私有模型量化流水线、企业级 KMS 水印、十亿级分布式引擎与非公开硬件定制内核均与开源仓库严格物理隔离。</li>
+            <li>公开文档只描述工程接口、数学不变量与实测数据，不依赖任何内部研究映射。</li>
+            <li>需要商业闭源授权或异构算力（ROCm / 昇腾 / 海光 DCU）适配，请联系 <a href="mailto:contact@lishudijun.com" style="text-decoration:underline;">contact@lishudijun.com</a>。</li>
+        </ul>
 
+        <h2 id="community">参与生态</h2>
+        <p>
+            欢迎在 GitHub Discussions 提交新模型压缩投票、实测 Benchmark 或架构探讨；若希望将你的衍生架构公开登记，可提交标准 Architecture Card。
+        </p>
+        <div class="hero-buttons">
+            <a class="button button-primary" href="../registry/">Architecture Registry</a>
+            <a class="button" href="https://github.com/Jugan65/lishu/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>
+        </div>
 
-<article class="docs-content">
-
-<p class="hero-label">
-DEVELOPER DOCUMENTATION
-</p>
-
-<h1>
-文档
-</h1>
-
-<p class="hero-description">
-这里记录公开工程层的使用方式、接口、示例和生态规则。
-内部研究映射与未公开技术不属于公开文档范围。
-</p>
-
-
-<h2 id="overview">
-概览
-</h2>
-
-<p>
-Lishu Open Technology 面向开发者和研究者提供公开基础实现。
-你可以阅读代码、运行示例、修改实现，
-也可以在此基础上探索新的系统结构。
-</p>
-
-
-<div class="docs-note">
-
-<strong>
-公开工程原则
-</strong>
-
-<p>
-公共文档重点回答：
-如何使用、如何组合、如何测试、如何扩展。
-不要求开发者理解任何内部理论来源。
-</p>
-
-</div>
-
-
-<h2 id="start">
-快速开始
-</h2>
-
-<pre><code>git clone https://github.com/Jugan65/lishu.git
-
-cd lishu
-
-# 查看项目
-ls
-
-# 阅读 README
-cat README.md
-</code></pre>
-
-
-<p>
-具体算法源码和运行方式将在对应模块发布后补充。
-</p>
-
-
-<h2 id="structure">
-推荐项目结构
-</h2>
-
-<pre><code>lishu/
-├── core/
-├── modules/
-├── examples/
-├── docs/
-├── architecture-cards/
-├── tests/
-├── .github/
-└── README.md
-</code></pre>
-
-
-<h2 id="principles">
-公开工程原则
-</h2>
-
-<ul>
-
-<li>
-接口和行为尽量清楚。
-</li>
-
-<li>
-公开代码不需要解释内部命名来源。
-</li>
-
-<li>
-公共实现与商业私有模块保持仓库隔离。
-</li>
-
-<li>
-公开仓库不得提交 Secret、Token、私有 API Key 或客户数据。
-</li>
-
-<li>
-破坏兼容性的重大修改使用新的版本号。
-</li>
-
-</ul>
-
-
-<h2 id="community">
-参与生态
-</h2>
-
-<p>
-你可以通过 GitHub Discussions 分享实验、想法和新的架构。
-如果希望新的结构进入 Architecture Registry，
-可以提交 Architecture Card。
-</p>
-
-<div class="hero-buttons">
-
-<a
-    class="button button-primary"
-    href="../registry/"
->
-Architecture Registry
-</a>
-
-<a
-    class="button"
-    href="https://github.com/Jugan65/lishu/discussions"
-    target="_blank"
-    rel="noopener noreferrer"
->
-Discussions
-</a>
-
-</div>
-
-
-<h2 id="security">
-安全问题
-</h2>
-
-<p>
-请不要通过公开 Issue 提交敏感漏洞、凭证或客户数据。
-</p>
-
-<p>
-
-安全相关问题请联系：
-
-<a
-    href="mailto:security@lishudijun.com"
->
-security@lishudijun.com
-</a>
-
-</p>
-
-
-</article>
-
-
+        <h2 id="security">安全漏洞反馈</h2>
+        <p>请勿在公开 Issue 中提交安全漏洞、密钥或客户敏感信息。安全披露请发送至：<a href="mailto:security@lishudijun.com" style="text-decoration:underline;">security@lishudijun.com</a>。</p>
+    </article>
 </main>
 
-
 <footer class="footer">
-
-<div>
-LISHU OPEN TECHNOLOGY
-</div>
-
-<div>
-Documentation
-</div>
-
+    <div>© 2026 LISHU TECHNOLOGIES · DOCUMENTATION</div>
+    <div class="footer-links">
+        <a href="../">Portal Home</a>
+        <a href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+    </div>
 </footer>
 
-
 </body>
-
 </html>

@@ -1,311 +1,583 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="Lishu Open Technology - 开放技术、文档、研究与开发者生态"
-    >
-
-    <title>Lishu Open Technology</title>
-
-    <link
-        rel="stylesheet"
-        href="./assets/css/main.css"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lishu Technologies — Extreme Sub-Bit AI Inference (WarpBit), 0-LUT Encrypted GPU Vector Search (WarpVec), Ornithopter FSI Simulation (FlapSim), and Audio Synthesis.">
+    <title>Lishu Technologies · AI Infrastructure &amp; Computational Systems</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
 </head>
-
 <body>
 
 <header class="site-header">
-
-    <a
-        class="logo"
-        href="./"
-    >
-        LISHU
-    </a>
-
-    <nav class="nav">
-
-        <a href="./docs/">
-            文档
+    <div class="brand-wrap">
+        <a class="logo" href="./">
+            <span class="logo-mark" aria-hidden="true"></span>
+            LISHU
         </a>
+        <span class="brand-tag">github.lishudijun.com</span>
+    </div>
 
-        <a href="./ecosystem/">
-            生态
-        </a>
-
-        <a href="./registry/">
-            架构库
-        </a>
-
-        <a
-            href="https://github.com/Jugan65/lishu/discussions"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            讨论
-        </a>
-
-        <a
-            href="https://github.com/Jugan65/lishu"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            GitHub
-        </a>
-
+    <nav class="nav" aria-label="Primary Navigation">
+        <a href="#projects" data-zh="核心产品" data-en="Projects">核心产品</a>
+        <a href="#models" data-zh="模型仓库" data-en="Model Hubs">模型仓库</a>
+        <a href="#commercial" data-zh="商业授权" data-en="Licensing">商业授权</a>
+        <a href="./docs/" data-zh="文档" data-en="Docs">文档</a>
+        <a href="./ecosystem/" data-zh="生态" data-en="Ecosystem">生态</a>
+        <a href="./registry/" data-zh="架构库" data-en="Registry">架构库</a>
+        <a href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">EN</button>
     </nav>
-
 </header>
-
 
 <main>
 
+    <!-- HERO -->
     <section class="hero">
-
-        <div class="hero-inner">
-
-            <p class="hero-label">
-                OPEN TECHNOLOGY · RESEARCH · ENGINEERING
-            </p>
-
-            <h1>
-                开放基础，
-                <br>
-                让新的结构继续生长。
-            </h1>
-
-            <p class="hero-description">
-                面向开发者、研究者和工程团队的公开技术入口。
-                这里提供源码、工程文档、实验讨论与架构登记。
-            </p>
-
-            <div class="hero-buttons">
-
-                <a
-                    class="button button-primary"
-                    href="https://github.com/Jugan65/lishu"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    查看代码
-                </a>
-
-                <a
-                    class="button"
-                    href="./docs/"
-                >
-                    阅读文档
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <section class="section">
-
-        <div class="section-header">
-
-            <span class="section-number">
-                01
-            </span>
-
+        <div class="hero-grid">
             <div>
-
-                <h2>
-                    一个入口，连接整个开放生态
-                </h2>
-
-                <p>
-                    代码、文档、讨论和架构记录统一托管，
-                    减少不必要的独立系统。
+                <p class="hero-eyebrow">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span data-zh="LISHU TECHNOLOGIES · 人工智能基础设施与计算系统" data-en="LISHU TECHNOLOGIES · AI INFRASTRUCTURE &amp; COMPUTATIONAL SYSTEMS">LISHU TECHNOLOGIES · 人工智能基础设施与计算系统</span>
                 </p>
 
+                <h1 data-zh="极致压缩，<br>硬件原生智能。" data-en="Extreme Compression.<br>Hardware-Native AI.">极致压缩，<br>硬件原生智能。</h1>
+
+                <p class="hero-description"
+                   data-zh="面向消费级显卡与企业级算力集群的开源核基础设施。让 30B–56B 大模型、13B–19B 视频生成 DiT、百万级无限上下文与加密向量检索引擎，在单张 12 GB 显卡上零卸载极速运行。"
+                   data-en="Open-core inference and systems engineering for consumer GPUs and enterprise clusters. Run 30B–56B LLMs, 13B–19B video DiTs, 1M+ infinite context, and encrypted vector search natively with zero offload on a single 12 GB GPU.">
+                    面向消费级显卡与企业级算力集群的开源核基础设施。让 30B–56B 大模型、13B–19B 视频生成 DiT、百万级无限上下文与加密向量检索引擎，在单张 12 GB 显卡上零卸载极速运行。
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button button-primary" href="#projects" data-zh="探索旗舰项目" data-en="Explore Flagships">探索旗舰项目</a>
+                    <a class="button" href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">GitHub Org</a>
+                    <a class="button button-subtle" href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                    <a class="button button-subtle" href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer" data-zh="ModelScope 魔搭" data-en="ModelScope">ModelScope 魔搭</a>
+                </div>
             </div>
 
+            <aside class="hero-panel" aria-label="Verified Hardware Snapshot">
+                <div class="hero-panel-head">
+                    <span>VERIFIED SNAPSHOT // RTX 3060 12 GB</span>
+                    <span class="hero-panel-badge">● LIVE</span>
+                </div>
+                <div class="hero-panel-row">
+                    <span class="hero-panel-k">WarpBit v0.6 · Qwen4-35B-A3B</span>
+                    <span class="hero-panel-v">6.92 GiB · 1-Bit MoE</span>
+                </div>
+                <div class="hero-panel-row">
+                    <span class="hero-panel-k">WarpBit 256S · Qwen3.8-27B</span>
+                    <span class="hero-panel-v">22.4 tok/s · 8.13 PPL</span>
+                </div>
+                <div class="hero-panel-row">
+                    <span class="hero-panel-k">WarpInf-F2 · 1,048,576 Ctx</span>
+                    <span class="hero-panel-v">0.506 ms scan · 100% NIAH</span>
+                </div>
+                <div class="hero-panel-row">
+                    <span class="hero-panel-k">WarpVec v2.0 · 1M Vectors</span>
+                    <span class="hero-panel-v">0.288 ms · 0 B Codebook</span>
+                </div>
+                <div class="hero-panel-row">
+                    <span class="hero-panel-k">Qwen3-Omni-30B-A3B T1.5</span>
+                    <span class="hero-panel-v">9.20 GiB · 0.00% CER</span>
+                </div>
+                <div class="hero-panel-foot">
+                    &gt; 5 Open-Core Flagships · 12+ Pre-Compressed Checkpoints · AGPL-3.0 / Commercial
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- KPI STRIP -->
+    <section class="kpi-strip" aria-label="Key Verified Metrics">
+        <div class="kpi-cell">
+            <div class="kpi-value">56.8B → 6.92 GiB</div>
+            <div class="kpi-label" data-zh="单张 12 GB 消费级显卡零卸载运行 Qwen4-35B-A3B" data-en="Zero-offload 1-Bit MoE inference on a single 12 GB RTX 3060">单张 12 GB 消费级显卡零卸载运行 Qwen4-35B-A3B</div>
+        </div>
+        <div class="kpi-cell">
+            <div class="kpi-value">1M+ Tokens</div>
+            <div class="kpi-label" data-zh="WarpInf-F2 硬件自适应无限上下文（100% 召回 / 0.506 ms）" data-en="WarpInf-F2 hardware-adaptive infinite context (100% recall · 0.506 ms)">WarpInf-F2 硬件自适应无限上下文（100% 召回 / 0.506 ms）</div>
+        </div>
+        <div class="kpi-cell">
+            <div class="kpi-value">92.89% NN5@10</div>
+            <div class="kpi-label" data-zh="WarpVec 2.0 零码本加密检索（100K 实测 / 零训练）" data-en="WarpVec 2.0 zero-LUT encrypted search (100K CLIP · 0.00 s training)">WarpVec 2.0 零码本加密检索（100K 实测 / 零训练）</div>
+        </div>
+        <div class="kpi-cell">
+            <div class="kpi-value">12+ Flagships</div>
+            <div class="kpi-label" data-zh="HuggingFace &amp; 魔搭同步发布：文本 / 音频 / 视频 DiT" data-en="Synced on HuggingFace &amp; ModelScope: LLMs · Omni Audio · Video DiTs">HuggingFace &amp; 魔搭同步发布：文本 / 音频 / 视频 DiT</div>
+        </div>
+    </section>
+
+    <!-- 01. FLAGSHIP PROJECTS -->
+    <section class="section" id="projects">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <div>
+                <h2 data-zh="五大核心开源产品矩阵" data-en="Flagship Open-Core Matrix">五大核心开源产品矩阵</h2>
+                <p data-zh="聚焦高壁垒底层引擎：极低比特推理、加密向量检索、仿生流固仿真与实时物理音频合成。全部仓库保持公开代码与商业内核严格解耦。"
+                   data-en="Five focused high-barrier engineering engines across sub-bit AI inference, encrypted vector search, flapping-wing FSI simulation, and real-time audio synthesis—strictly decoupled between open-core and commercial tiers.">
+                    聚焦高壁垒底层引擎：极低比特推理、加密向量检索、仿生流固仿真与实时物理音频合成。全部仓库保持公开代码与商业内核严格解耦。
+                </p>
+            </div>
         </div>
 
+        <div class="project-grid">
+            <!-- 1. WarpBit -->
+            <article class="project-card span-3">
+                <div>
+                    <div class="project-top">
+                        <span class="project-id">FLAGSHIP // 01</span>
+                        <span class="badge badge-blue">AGPL-3.0 / Commercial</span>
+                    </div>
+                    <h3>WarpBit v0.6</h3>
+                    <p class="project-sub">Sub-Bit LLM / MoE / DiT Engine + WarpInf-F2 Infinite Context</p>
+                    <p class="project-desc"
+                       data-zh="面向大语言模型、MoE 与视频/图像 DiT 的全栈极速低比特推理引擎。内置 H4 高速并行、256 态双流水与 1024 态极限压缩三档内核，并深度集成 WarpInf-F2 百万至千万级硬件自适应无限上下文。"
+                       data-en="Full-stack sub-bit CUDA/Triton inference engine for LLMs, MoE, Omni-Audio, and Video/Image DiTs. Features three hardware-matched tiers (H4 Parallel, 256S Dual-Pipeline, 1024S Ultra-Low-Bit) plus WarpInf-F2 1M–10M+ infinite KV context.">
+                        面向大语言模型、MoE 与视频/图像 DiT 的全栈极速低比特推理引擎。内置 H4 高速并行、256 态双流水与 1024 态极限压缩三档内核，并深度集成 WarpInf-F2 百万至千万级硬件自适应无限上下文。
+                    </p>
+                    <ul class="spec-list">
+                        <li>256S Dual-Pipe: Qwen3.8-27B @ 8.14 GiB · 22.4 tok/s · 8.13 WT2 PPL</li>
+                        <li>1024S MoE: Qwen4-35B-A3B (56.8B) @ 6.92 GiB · MTP Speculative Decode</li>
+                        <li>WarpInf-F2: 1M GPU Scan 0.506 ms · 384B Keystream Lock · NVMe Tier-2</li>
+                    </ul>
+                </div>
+                <div class="card-links">
+                    <a class="card-link" href="https://github.com/Lishu-Technologies/WarpBit" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a class="card-link secondary" href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                    <a class="card-link secondary" href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer">ModelScope</a>
+                </div>
+            </article>
+
+            <!-- 2. WarpVec -->
+            <article class="project-card span-3">
+                <div>
+                    <div class="project-top">
+                        <span class="project-id">FLAGSHIP // 02</span>
+                        <span class="badge badge-green">v2.0.0 · AGPL-3.0 / Commercial</span>
+                    </div>
+                    <h3>WarpVec v2.0</h3>
+                    <p class="project-sub">0-LUT Hardware-Native Encrypted Vector Engine</p>
+                    <p class="project-desc"
+                       data-zh="无需训练、零字节码本（0 B LUT）的硬件原生加密向量检索引擎。基于对合 F2-Chirp 变换与 CUDA 位平面 popc 算子，实现端到端租户密钥绑定，云端密态检索防泄露。"
+                       data-en="Training-free, zero-codebook (0 B LUT) GPU vector search engine powered by involutory F2-Chirp transforms and CUDA bit-plane popc kernels—delivering native tenant-keyed encrypted cloud RAG.">
+                        无需训练、零字节码本（0 B LUT）的硬件原生加密向量检索引擎。基于对合 F2-Chirp 变换与 CUDA 位平面 popc 算子，实现端到端租户密钥绑定，云端密态检索防泄露。
+                    </p>
+                    <ul class="spec-list">
+                        <li>100K Real CLIP: 92.89% Float-NN5@10 @ 1.021 b/d eff (0.00 s training)</li>
+                        <li>1M Stress Test: 0.13 s Build (7.7M vec/s) · 64 MiB GPU · 0.288 ms/q</li>
+                        <li>Encrypted RAG Attack: Wrong-Key Top-1 = 0/256 · NN5@10 = 0.00%</li>
+                    </ul>
+                </div>
+                <div class="card-links">
+                    <a class="card-link" href="https://github.com/Lishu-Technologies/WarpVec" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a class="card-link secondary" href="https://github.com/Lishu-Technologies/WarpVec/blob/main/docs/ARCHITECTURE_AND_COMMERCIAL_PLAN.md" target="_blank" rel="noopener noreferrer" data-zh="商业架构规划" data-en="Commercial Plan">商业架构规划</a>
+                </div>
+            </article>
+
+            <!-- 3. Lishu-FlapSim -->
+            <article class="project-card">
+                <div>
+                    <div class="project-top">
+                        <span class="project-id">ENGINE // 03</span>
+                        <span class="badge badge-amber">v2.0 · AGPL / Commercial</span>
+                    </div>
+                    <h3>Lishu-FlapSim</h3>
+                    <p class="project-sub">2D Causal FSI &amp; Curle Aeroacoustics</p>
+                    <p class="project-desc"
+                       data-zh="仿生扑翼飞行器因果流固耦合（FSI）与 Curle 气动声学仿真框架，支持非定常气动力闭环验证与低噪声翼型结构优化。"
+                       data-en="Bio-inspired ornithopter simulator combining 2D causal fluid-structure interaction (FSI) with Curle aeroacoustics for unsteady aerodynamic and low-noise wing optimization.">
+                        仿生扑翼飞行器因果流固耦合（FSI）与 Curle 气动声学仿真框架，支持非定常气动力闭环验证与低噪声翼型结构优化。
+                    </p>
+                </div>
+                <div class="card-links">
+                    <a class="card-link" href="https://github.com/Lishu-Technologies/Lishu-FlapSim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+            </article>
+
+            <!-- 4. Lishu-OpenSeedAudio -->
+            <article class="project-card">
+                <div>
+                    <div class="project-top">
+                        <span class="project-id">AUDIO // 04</span>
+                        <span class="badge">ComfyUI 6-Node Pack</span>
+                    </div>
+                    <h3>Lishu-OpenSeedAudio</h3>
+                    <p class="project-sub">Cinema Video Audio &amp; 3s Voice Cloning</p>
+                    <p class="project-desc"
+                       data-zh="影视级视频配音与音效生成套件，支持 3 秒零样本高保真音色克隆，并内置 ComfyUI 6 节点专业工作流。"
+                       data-en="Cinema-grade video-to-audio synthesis and 3-second zero-shot voice cloning studio, shipping with a production ComfyUI 6-Node Pro Pack.">
+                        影视级视频配音与音效生成套件，支持 3 秒零样本高保真音色克隆，并内置 ComfyUI 6 节点专业工作流。
+                    </p>
+                </div>
+                <div class="card-links">
+                    <a class="card-link" href="https://github.com/Lishu-Technologies/Lishu-OpenSeedAudio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+            </article>
+
+            <!-- 5. Lishu-ProtoVoice -->
+            <article class="project-card">
+                <div>
+                    <div class="project-top">
+                        <span class="project-id">AUDIO // 05</span>
+                        <span class="badge badge-green">MIT License</span>
+                    </div>
+                    <h3>Lishu-ProtoVoice</h3>
+                    <p class="project-sub">Real-Time Physical Vocal Tract (&lt;25 ms CPU)</p>
+                    <p class="project-desc"
+                       data-zh="纯 CPU 低于 25 ms 延迟的物理发音器官声道建模与声调原语合成引擎，零神经网络权重即可驱动实时拟人发声。"
+                       data-en="Sub-25 ms CPU real-time physical articulatory vocal tract synthesizer and tonal proto-language engine with MIT open-source licensing.">
+                        纯 CPU 低于 25 ms 延迟的物理发音器官声道建模与声调原语合成引擎，零神经网络权重即可驱动实时拟人发声。
+                    </p>
+                </div>
+                <div class="card-links">
+                    <a class="card-link" href="https://github.com/Lishu-Technologies/Lishu-ProtoVoice" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 02. LIVE MODEL HUBS -->
+    <section class="section" id="models">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <div>
+                <h2 data-zh="已发布压缩模型总览" data-en="Live Pre-Compressed Model Hubs">已发布压缩模型总览</h2>
+                <p data-zh="全部权重均在本地 RTX 3060 12 GB 实机通过精度与速度验证，双平台（HuggingFace 国际站 / 魔搭国内高速站）同步托管。"
+                   data-en="All checkpoints are hardware-verified on a single 12 GB RTX 3060 and mirrored across HuggingFace (global) and ModelScope (China high-speed).">
+                    全部权重均在本地 RTX 3060 12 GB 实机通过精度与速度验证，双平台（HuggingFace 国际站 / 魔搭国内高速站）同步托管。
+                </p>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <div class="filter-tabs" role="tablist" aria-label="Model Categories">
+                <button class="filter-tab active" data-filter="all" type="button" data-zh="全部模型" data-en="All Models">全部模型</button>
+                <button class="filter-tab" data-filter="text" type="button" data-zh="大语言模型 / MoE" data-en="Text &amp; MoE">大语言模型 / MoE</button>
+                <button class="filter-tab" data-filter="audio" type="button" data-zh="全模态音频" data-en="Omni Audio">全模态音频</button>
+                <button class="filter-tab" data-filter="dit" type="button" data-zh="图像 / 视频 DiT" data-en="Image &amp; Video DiT">图像 / 视频 DiT</button>
+            </div>
+            <div class="hub-shortcuts">
+                <a class="hub-pill" href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">HF: Jugan1996 ↗</a>
+                <a class="hub-pill" href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer">MS: jugan96 ↗</a>
+            </div>
+        </div>
+
+        <div class="model-table-wrap">
+            <table class="model-table">
+                <thead>
+                    <tr>
+                        <th data-zh="模型仓库" data-en="Checkpoint">模型仓库</th>
+                        <th data-zh="模态 / 档位" data-en="Category / Tier">模态 / 档位</th>
+                        <th data-zh="实测指标 (RTX 3060 12 GB)" data-en="Verified Telemetry (RTX 3060 12 GB)">实测指标 (RTX 3060 12 GB)</th>
+                        <th data-zh="下载入口" data-en="Hub Links">下载入口</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-cat="text">
+                        <td>
+                            <div class="model-name">Qwen4-35B-A3B-WarpBit-1Bit</div>
+                            <div class="model-meta">56.8B MoE + WarpInf-F2 Infinite Context</div>
+                        </td>
+                        <td><span class="badge badge-blue">1024S · 1-Bit MoE</span></td>
+                        <td>6.92 GiB GPU · 15.82 WT2 PPL · 920K GPU KV Co-Resident</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen4-35B-A3B-WarpBit-1Bit" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Qwen4-35B-A3B-WarpBit-1Bit" target="_blank" rel="noopener noreferrer">ModelScope</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="text">
+                        <td>
+                            <div class="model-name">Qwen3.8-27B-WarpBit-v6</div>
+                            <div class="model-meta">27B Dense Flagship + WarpInf-F2</div>
+                        </td>
+                        <td><span class="badge badge-blue">256S Dual-Pipe</span></td>
+                        <td>8.14 GiB GPU · 20.85–22.42 tok/s · 8.13 PPL · 100% Code pass@1</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen3.8-27B-WarpBit-v6" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Qwen3.8-27B-WarpBit-v6" target="_blank" rel="noopener noreferrer">ModelScope</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="text">
+                        <td>
+                            <div class="model-name">Qwen3.5-9B-WarpBit-H4</div>
+                            <div class="model-meta">9B High-Throughput Parallel + WarpInf-F2</div>
+                        </td>
+                        <td><span class="badge badge-green">H4 Parallel</span></td>
+                        <td>8 GB GPU Friendly · High-Throughput Native CUDA Decode</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen3.5-9B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Qwen3.5-9B-WarpBit-H4" target="_blank" rel="noopener noreferrer">ModelScope</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="audio">
+                        <td>
+                            <div class="model-name">Qwen3-Omni-30B-A3B-WarpBit-T1.5</div>
+                            <div class="model-meta">30B Any-to-Any Audio/Speech/Text MoE</div>
+                        </td>
+                        <td><span class="badge badge-amber">Acoustic-Safe T1.5</span></td>
+                        <td>9.20 GiB GPU · 23.04 tok/s · 0.00% CER · 12.99 PPL</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen3-Omni-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Qwen3-Omni-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">ModelScope</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="dit">
+                        <td>
+                            <div class="model-name">Qwen-Image-2512-WarpBit (H4 / T2.5)</div>
+                            <div class="model-meta">20B Flagship Image Generation DiT</div>
+                        </td>
+                        <td><span class="badge">Image DiT · 2 Tiers</span></td>
+                        <td>12 GB GPU Native · Full-Turbo FP16-acc + SageAttn</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Qwen-Image-2512-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">MS T2.5</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="dit">
+                        <td>
+                            <div class="model-name">HunyuanVideo-13B-WarpBit (H4 / T2.5)</div>
+                            <div class="model-meta">13B Cinema Text-to-Video DiT</div>
+                        </td>
+                        <td><span class="badge">Video DiT · 2 Tiers</span></td>
+                        <td>12 GB GPU Zero-Offload · Animated Live Previews</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/HunyuanVideo-13B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">MS T2.5</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="dit">
+                        <td>
+                            <div class="model-name">Wan2.2-T2V-A14B-WarpBit (H4 / T2.5)</div>
+                            <div class="model-meta">A14B MoE Text-to-Video DiT</div>
+                        </td>
+                        <td><span class="badge">Video DiT · 2 Tiers</span></td>
+                        <td>12 GB GPU Native · Full-Turbo CUDA Kernels</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Wan2.2-T2V-A14B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/Wan2.2-T2V-A14B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/Wan2.2-T2V-A14B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">MS T2.5</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr data-cat="dit">
+                        <td>
+                            <div class="model-name">LTX-2-19B-WarpBit (H4 / T2.5)</div>
+                            <div class="model-meta">19B Real-Time Video Generation DiT</div>
+                        </td>
+                        <td><span class="badge">Video DiT · 2 Tiers</span></td>
+                        <td>12 GB GPU Native · High-FPS Local Generation</td>
+                        <td>
+                            <div class="hub-links">
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+                                <a class="hub-pill" href="https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+                                <a class="hub-pill" href="https://modelscope.cn/models/jugan96/LTX-2-19B-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">MS T2.5</a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 03. OPEN-CORE & COMMERCIAL LICENSING -->
+    <section class="section" id="commercial">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <div>
+                <h2 data-zh="开源核与企业商业双轨架构" data-en="Open-Core &amp; Commercial Dual-Track">开源核与企业商业双轨架构</h2>
+                <p data-zh="清晰的边界保障开发者自由验证与二次创新，同时为云厂商、硬件原厂及企业级私有化部署提供完整的商业授权与定制算子支持。"
+                   data-en="Clear licensing boundaries empower open academic/developer verification while delivering turnkey commercial licenses, proprietary quantizers, and custom silicon kernels for enterprises and cloud providers.">
+                    清晰的边界保障开发者自由验证与二次创新，同时为云厂商、硬件原厂及企业级私有化部署提供完整的商业授权与定制算子支持。
+                </p>
+            </div>
+        </div>
+
+        <div class="track-grid">
+            <div class="track-card">
+                <span class="badge badge-green">OPEN-CORE // AGPL-3.0 &amp; MIT</span>
+                <h3 data-zh="开发者社区版" data-en="Community Open-Core">开发者社区版</h3>
+                <p data-zh="面向个人开发者、科研机构与开源项目，开箱即用并可独立复现所有公开基准。"
+                   data-en="Built for independent researchers, developers, and open-source projects with fully reproducible public benchmarks.">
+                    面向个人开发者、科研机构与开源项目，开箱即用并可独立复现所有公开基准。
+                </p>
+                <ul class="track-list">
+                    <li data-zh="WarpBit CUDA/Triton 极速推理算子与 WarpInf-F2 无限上下文引擎" data-en="WarpBit CUDA/Triton inference kernels &amp; WarpInf-F2 infinite context">WarpBit CUDA/Triton 极速推理算子与 WarpInf-F2 无限上下文引擎</li>
+                    <li data-zh="WarpVec 2.0 单机 GPU 0-LUT 加密向量检索引擎与基准脚本" data-en="WarpVec 2.0 single-GPU 0-LUT encrypted search engine &amp; benchmarks">WarpVec 2.0 单机 GPU 0-LUT 加密向量检索引擎与基准脚本</li>
+                    <li data-zh="HuggingFace &amp; 魔搭全部公开预压缩旗舰模型权重" data-en="All public pre-compressed checkpoints on HuggingFace &amp; ModelScope">HuggingFace &amp; 魔搭全部公开预压缩旗舰模型权重</li>
+                    <li data-zh="FlapSim 2.0 仿真器、OpenSeedAudio 与 ProtoVoice 开源代码" data-en="FlapSim 2.0 simulator, OpenSeedAudio, and MIT ProtoVoice">FlapSim 2.0 仿真器、OpenSeedAudio 与 ProtoVoice 开源代码</li>
+                </ul>
+                <a class="button" href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer" data-zh="浏览 GitHub 组织" data-en="Browse GitHub Org">浏览 GitHub 组织</a>
+            </div>
+
+            <div class="track-card dark">
+                <span class="badge badge-amber">ENTERPRISE // COMMERCIAL</span>
+                <h3 data-zh="企业商业版与异构算力合作" data-en="Enterprise &amp; Silicon Licensing">企业商业版与异构算力合作</h3>
+                <p data-zh="面向闭源 SaaS、私有化大模型服务商、向量数据库厂商与国产/异构 AI 芯片生态。"
+                   data-en="Tailored for proprietary SaaS deployments, OEM appliances, vector database vendors, and heterogeneous AI silicon partners.">
+                    面向闭源 SaaS、私有化大模型服务商、向量数据库厂商与国产/异构 AI 芯片生态。
+                </p>
+                <ul class="track-list">
+                    <li data-zh="闭源分发与商用免 AGPL 传染授权（WarpBit / WarpVec / FlapSim）" data-en="Proprietary &amp; OEM commercial licenses (exempt from AGPL copyleft)">闭源分发与商用免 AGPL 传染授权（WarpBit / WarpVec / FlapSim）</li>
+                    <li data-zh="私有高精度模型压缩流水线与行业专属模型定制量化" data-en="Private high-precision compression pipelines &amp; custom model quantization">私有高精度模型压缩流水线与行业专属模型定制量化</li>
+                    <li data-zh="多平台异构算子适配（HBM 云端卡 / AMD ROCm / 昇腾 / 海光 DCU）" data-en="Multi-silicon kernels (HBM Cloud GPUs, AMD ROCm, Ascend, Hygon DCU)">多平台异构算子适配（HBM 云端卡 / AMD ROCm / 昇腾 / 海光 DCU）</li>
+                    <li data-zh="WarpVec 企业级边界精炼、KMS 密钥水印与十亿级 NVMe 分布式检索" data-en="WarpVec Enterprise: boundary refinement, KMS watermarking &amp; billion-scale NVMe">WarpVec 企业级边界精炼、KMS 密钥水印与十亿级 NVMe 分布式检索</li>
+                </ul>
+                <a class="button" href="mailto:contact@lishudijun.com?subject=Lishu%20Technologies%20Commercial%20Licensing" data-zh="联系商业授权" data-en="Request Commercial License">联系商业授权</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04. PORTAL DIRECTORY -->
+    <section class="section">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <div>
+                <h2 data-zh="开发者资源与生态入口" data-en="Developer Resources &amp; Ecosystem">开发者资源与生态入口</h2>
+                <p data-zh="快速获取环境配置指南、生态协作规则与公开架构登记卡。"
+                   data-en="Direct access to engineering documentation, open-core governance rules, and the public Architecture Registry.">
+                    快速获取环境配置指南、生态协作规则与公开架构登记卡。
+                </p>
+            </div>
+        </div>
 
         <div class="feature-grid">
-
-            <a
-                class="feature-card"
-                href="https://github.com/Jugan65/lishu"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-
-                <span class="feature-id">
-                    A
-                </span>
-
-                <h3>
-                    Open Source
-                </h3>
-
-                <p>
-                    公开代码、示例、版本发布和开发资源。
-                </p>
-
+            <a class="feature-card" href="./docs/">
+                <span class="feature-id">DIR // A</span>
+                <div>
+                    <h3 data-zh="工程文档" data-en="Documentation">工程文档</h3>
+                    <p data-zh="WarpBit、WarpVec 与多仓库快速启动命令、环境要求与安全边界说明。" data-en="Quickstart commands, CUDA environment setup, and engineering boundaries.">WarpBit、WarpVec 与多仓库快速启动命令、环境要求与安全边界说明。</p>
+                </div>
             </a>
 
-
-            <a
-                class="feature-card"
-                href="./docs/"
-            >
-
-                <span class="feature-id">
-                    B
-                </span>
-
-                <h3>
-                    Documentation
-                </h3>
-
-                <p>
-                    使用方式、工程接口和开发指南。
-                </p>
-
+            <a class="feature-card" href="./ecosystem/">
+                <span class="feature-id">DIR // B</span>
+                <div>
+                    <h3 data-zh="开放生态" data-en="Open Ecosystem">开放生态</h3>
+                    <p data-zh="二次开发自由度、源码自主边界、品牌归属与社区讨论板块。" data-en="Contributor guidelines, independent forks, licensing clarity, and community topics.">二次开发自由度、源码自主边界、品牌归属与社区讨论板块。</p>
+                </div>
             </a>
 
-
-            <a
-                class="feature-card"
-                href="https://github.com/Jugan65/lishu/discussions"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-
-                <span class="feature-id">
-                    C
-                </span>
-
-                <h3>
-                    Discussions
-                </h3>
-
-                <p>
-                    想法、实验、问题和技术交流。
-                </p>
-
+            <a class="feature-card" href="./registry/">
+                <span class="feature-id">DIR // C</span>
+                <div>
+                    <h3 data-zh="架构登记库" data-en="Architecture Registry">架构登记库</h3>
+                    <p data-zh="基于标准 Architecture Card 记录生态内衍生的新结构与实测观察。" data-en="Register novel architectures and empirical observations via standard Architecture Cards.">基于标准 Architecture Card 记录生态内衍生的新结构与实测观察。</p>
+                </div>
             </a>
 
-
-            <a
-                class="feature-card"
-                href="./registry/"
-            >
-
-                <span class="feature-id">
-                    D
-                </span>
-
-                <h3>
-                    Architecture Registry
-                </h3>
-
-                <p>
-                    记录生态中产生的新结构与方法。
-                </p>
-
+            <a class="feature-card" href="https://github.com/Jugan65/lishu/discussions" target="_blank" rel="noopener noreferrer">
+                <span class="feature-id">DIR // D</span>
+                <div>
+                    <h3 data-zh="社区讨论" data-en="Discussions">社区讨论</h3>
+                    <p data-zh="Benchmark 反馈、硬件适配需求、新模型压缩投票与技术交流。" data-en="Benchmarks, hardware requests, model quantization votes, and Q&amp;A.">Benchmark 反馈、硬件适配需求、新模型压缩投票与技术交流。</p>
+                </div>
             </a>
-
         </div>
-
     </section>
 
-
-    <section class="section philosophy">
-
-        <div class="philosophy-left">
-
-            <span class="section-number">
-                02
-            </span>
-
-            <h2>
-                Explore.
-                <br>
-                Build.
-                <br>
-                Extend.
-            </h2>
-
+    <!-- 05. CONTACT -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <span class="section-number">05</span>
+            <div>
+                <h2 data-zh="联系我们" data-en="Contact">联系我们</h2>
+            </div>
         </div>
 
-        <div class="philosophy-right">
-
-            <p>
-                开放代码不是为了规定所有人的答案。
-            </p>
-
-            <p>
-                我们提供可以运行的基础，
-                让开发者自行实验、组合、修改和扩展。
-            </p>
-
-            <p>
-                新的实现可以保持独立，
-                新的方法也可以被整个生态看见。
-            </p>
-
+        <div class="contact-grid">
+            <div>
+                <p style="margin:0;color:var(--ink-muted);" data-zh="商业授权、算力合作、定制量化与一般技术事务：" data-en="Commercial licensing, hardware partnerships, custom quantization &amp; general inquiries:">商业授权、算力合作、定制量化与一般技术事务：</p>
+                <a class="contact-email" href="mailto:contact@lishudijun.com">contact@lishudijun.com</a>
+            </div>
+            <div class="contact-meta">
+                <div>
+                    <strong>SECURITY DISCLOSURE</strong>
+                    <a href="mailto:security@lishudijun.com">security@lishudijun.com</a>
+                </div>
+                <div>
+                    <strong>OFFICIAL CHANNELS</strong>
+                    GitHub: <a href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">Lishu-Technologies</a> ·
+                    HF: <a href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">Jugan1996</a> ·
+                    MS: <a href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer">jugan96</a>
+                </div>
+            </div>
         </div>
-
-    </section>
-
-
-    <section class="section contact-section">
-
-        <span class="section-number">
-            03
-        </span>
-
-        <h2>
-            Contact
-        </h2>
-
-        <p>
-            一般联系与技术生态事务
-        </p>
-
-        <a
-            class="contact-email"
-            href="mailto:contact@lishudijun.com"
-        >
-            contact@lishudijun.com
-        </a>
-
     </section>
 
 </main>
 
-
 <footer class="footer">
-
-    <div>
-        LISHU OPEN TECHNOLOGY
+    <div>© 2026 LISHU TECHNOLOGIES · GITHUB.LISHUDIJUN.COM</div>
+    <div class="footer-links">
+        <a href="https://github.com/Lishu-Technologies" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://huggingface.co/Jugan1996" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+        <a href="https://modelscope.cn/profile/jugan96" target="_blank" rel="noopener noreferrer">ModelScope</a>
+        <a href="./docs/">Docs</a>
+        <a href="./registry/">Registry</a>
     </div>
-
-    <div>
-        GitHub · Research · Engineering
-    </div>
-
 </footer>
 
+<script>
+(function () {
+    // 1. Model Hub Category Filter
+    var tabs = document.querySelectorAll('.filter-tab');
+    var rows = document.querySelectorAll('.model-table tbody tr');
+    tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+            tabs.forEach(function (t) { t.classList.remove('active'); });
+            tab.classList.add('active');
+            var f = tab.getAttribute('data-filter');
+            rows.forEach(function (row) {
+                var cat = row.getAttribute('data-cat');
+                if (f === 'all' || cat === f) {
+                    row.classList.remove('hidden');
+                } else {
+                    row.classList.add('hidden');
+                }
+            });
+        });
+    });
+
+    // 2. ZH / EN Bilingual Switch
+    var btn = document.getElementById('langToggle');
+    var lang = localStorage.getItem('lishu_lang') || 'zh';
+    function applyLang(l) {
+        lang = l;
+        document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
+        btn.textContent = l === 'en' ? '中文' : 'EN';
+        document.querySelectorAll('[data-zh][data-en]').forEach(function (el) {
+            var val = el.getAttribute(l === 'en' ? 'data-en' : 'data-zh');
+            if (val.indexOf('<br>') !== -1) {
+                el.innerHTML = val;
+            } else {
+                el.textContent = val;
+            }
+        });
+        localStorage.setItem('lishu_lang', l);
+    }
+    btn.addEventListener('click', function () {
+        applyLang(lang === 'zh' ? 'en' : 'zh');
+    });
+    if (lang === 'en') { applyLang('en'); }
+})();
+</script>
 
 </body>
-
 </html>
