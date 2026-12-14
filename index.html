@@ -7,7 +7,7 @@
     <title>Lishu Technologies · AI Infrastructure &amp; Computational Systems</title>
     <link rel="stylesheet" href="./assets/css/main.css">
 </head>
-<body>
+<body data-title-zh="Lishu Technologies · 人工智能基础设施与计算系统" data-title-en="Lishu Technologies · AI Infrastructure &amp; Computational Systems">
 
 <header class="site-header">
     <div class="brand-wrap">
@@ -534,9 +534,10 @@
     </div>
 </footer>
 
+<script src="./assets/js/i18n.js"></script>
 <script>
 (function () {
-    // 1. Model Hub Category Filter
+    // Model Hub Category Filter
     var tabs = document.querySelectorAll('.filter-tab');
     var rows = document.querySelectorAll('.model-table tbody tr');
     tabs.forEach(function (tab) {
@@ -554,28 +555,6 @@
             });
         });
     });
-
-    // 2. ZH / EN Bilingual Switch
-    var btn = document.getElementById('langToggle');
-    var lang = localStorage.getItem('lishu_lang') || 'zh';
-    function applyLang(l) {
-        lang = l;
-        document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
-        btn.textContent = l === 'en' ? '中文' : 'EN';
-        document.querySelectorAll('[data-zh][data-en]').forEach(function (el) {
-            var val = el.getAttribute(l === 'en' ? 'data-en' : 'data-zh');
-            if (val.indexOf('<br>') !== -1) {
-                el.innerHTML = val;
-            } else {
-                el.textContent = val;
-            }
-        });
-        localStorage.setItem('lishu_lang', l);
-    }
-    btn.addEventListener('click', function () {
-        applyLang(lang === 'zh' ? 'en' : 'zh');
-    });
-    if (lang === 'en') { applyLang('en'); }
 })();
 </script>
 
