@@ -82,7 +82,7 @@
       <div class="stat reveal"><b><span data-count="6.92" data-dec="2">0</span> GiB</b><span data-zh="56.8B MoE 压至单卡 12 GB 零卸载" data-en="56.8B MoE fits a single 12 GB GPU, zero offload">56.8B MoE 压至单卡 12 GB 零卸载</span></div>
       <div class="stat blue reveal"><b>1M+ <small style="font-size:.55em">TOKENS</small></b><span data-zh="WarpInf-F2 硬件自适应无限上下文 · 100% 召回" data-en="WarpInf-F2 hardware-adaptive infinite context · 100% recall">WarpInf-F2 硬件自适应无限上下文 · 100% 召回</span></div>
       <div class="stat amber reveal"><b><span data-count="92.89" data-dec="2">0</span>%</b><span data-zh="WarpVec 2.0 零码本加密检索 NN5@10 · 零训练" data-en="WarpVec 2.0 zero-LUT encrypted retrieval NN5@10 · zero training">WarpVec 2.0 零码本加密检索 NN5@10 · 零训练</span></div>
-      <div class="stat violet reveal"><b><span data-count="20" data-dec="0">0</span>+</b><span data-zh="旗舰模型 HuggingFace &amp; 魔搭同步发布" data-en="Flagships released on HuggingFace &amp; ModelScope">旗舰模型 HuggingFace &amp; 魔搭同步发布</span></div>
+      <div class="stat violet reveal"><b><span data-count="24" data-dec="0">0</span></b><span data-zh="旗舰模型 HF &amp; 魔搭同步 · 5大消费卡架构实测" data-en="24 Flagships on HF &amp; MS · 5 Consumer GPU Archs Verified">旗舰模型 HF &amp; 魔搭同步 · 5大消费卡架构实测</span></div>
     </div>
   </div>
 </section>
@@ -269,6 +269,26 @@
         </div>
       </div>
 
+      <div class="model-row" data-cat="llm">
+        <div class="m-name"><b>Qwen3-Coder-30B-A3B-WarpBit-T1.5</b><span>30B 128E Agentic Coding MoE (8 GB Ready)</span></div>
+        <div class="m-tier"><span class="tier">1024S · 1.5-Bit MoE</span></div>
+        <div class="m-metric">6.66 GiB GPU · 19.84 tok/s · 90.0% Python pass@1 · 8.53× Shrink</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/Qwen3-Coder-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">HF ↗</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/Qwen3-Coder-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 ↗" data-en="MS ↗">魔搭 ↗</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="llm">
+        <div class="m-name"><b>GLM-4.7-Flash-WarpBit-T1.5</b><span>30B 64E MLA + MoE Reasoning Engine (8 GB Ready)</span></div>
+        <div class="m-tier"><span class="tier">1024S · 1.5-Bit MoE</span></div>
+        <div class="m-metric">7.02 GiB GPU · 14.38 tok/s · 80.0% Python pass@1 · 7.93× Shrink</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/GLM-4.7-Flash-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">HF ↗</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/GLM-4.7-Flash-WarpBit-T1.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 ↗" data-en="MS ↗">魔搭 ↗</a>
+        </div>
+      </div>
+
       <div class="model-row" data-cat="omni">
         <div class="m-name"><b>Qwen3-Omni-30B-A3B-WarpBit-T1.5</b><span>30B Any-to-Any Audio/Speech/Text MoE</span></div>
         <div class="m-tier"><span class="tier violet">Acoustic-Safe T1.5</span></div>
@@ -276,6 +296,18 @@
         <div class="m-links">
           <a class="dl" href="https://huggingface.co/Jugan1996/Qwen3-Omni-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer">HF ↗</a>
           <a class="dl ms" href="https://modelscope.cn/models/jugan96/Qwen3-Omni-30B-A3B-WarpBit-T1.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 ↗" data-en="MS ↗">魔搭 ↗</a>
+        </div>
+      </div>
+
+      <div class="model-row" data-cat="image">
+        <div class="m-name"><b>FLUX.2-dev-WarpBit (H4 / T2.5)</b><span>32.2B Flagship Image Generation DiT (12 GB Fit!)</span></div>
+        <div class="m-tier"><span class="tier amber">Image DiT · 2 Tiers</span></div>
+        <div class="m-metric">8.97 GiB T2.5 (11.35 s/pass RTX 3060) · 2.28 s/pass H4 (RTX 4090)</div>
+        <div class="m-links">
+          <a class="dl" href="https://huggingface.co/Jugan1996/FLUX.2-dev-WarpBit-T2.5" target="_blank" rel="noopener noreferrer">HF T2.5</a>
+          <a class="dl" href="https://huggingface.co/Jugan1996/FLUX.2-dev-WarpBit-H4" target="_blank" rel="noopener noreferrer">HF H4</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/FLUX.2-dev-WarpBit-T2.5" target="_blank" rel="noopener noreferrer" data-zh="魔搭 T2.5" data-en="MS T2.5">魔搭 T2.5</a>
+          <a class="dl ms" href="https://modelscope.cn/models/jugan96/FLUX.2-dev-WarpBit-H4" target="_blank" rel="noopener noreferrer" data-zh="魔搭 H4" data-en="MS H4">魔搭 H4</a>
         </div>
       </div>
 
@@ -365,7 +397,7 @@
 
       <div class="model-empty" id="modelEmpty" data-zh="该分类下暂无模型" data-en="No models in this category">该分类下暂无模型</div>
     </div>
-    <p class="bench-note" data-zh="* 全部基准为 RTX 3060 12 GB 实测数据，可在开源仓库独立复现。" data-en="* All benchmarks measured on RTX 3060 12 GB and independently reproducible from the open-source repos.">* 全部基准为 RTX 3060 12 GB 实测数据，可在开源仓库独立复现。</p>
+    <p class="bench-note" data-zh="* 全套 CUDA &amp; AMD ROCm/HIP 算子已实机通过 5 大消费级架构验证：NVIDIA RTX 30 (sm_86) · RTX 40 (sm_89) · RTX 50 (sm_120) · AMD RDNA 3 (RX 7900 XTX, 3.32×) · AMD RDNA 4 (RX 9070 XT, 1.90×)，均可在开源仓库独立复现。" data-en="* Full CUDA &amp; AMD ROCm/HIP kernels live-verified across all 5 consumer architectures: NVIDIA RTX 30 (sm_86), RTX 40 (sm_89), RTX 50 (sm_120), AMD RDNA 3 (RX 7900 XTX, 3.32x), and AMD RDNA 4 (RX 9070 XT, 1.90x).">* 全套 CUDA &amp; AMD ROCm/HIP 算子已实机通过 5 大消费级架构验证：NVIDIA RTX 30 (sm_86) · RTX 40 (sm_89) · RTX 50 (sm_120) · AMD RDNA 3 (RX 7900 XTX, 3.32×) · AMD RDNA 4 (RX 9070 XT, 1.90×)，均可在开源仓库独立复现。</p>
   </div>
 </section>
 
